@@ -12,7 +12,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Qual IA sai mais barata](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[![Qual IA sai mais barata](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/)
 
 ## O que êÂ©
 
@@ -21,7 +21,7 @@ Serve para quem paga IA e quer escolher sem desperdiêÂ§ar dinheiro. Para le
 
 ## ê°Å¸ââ Guia
 
-Guia completo, em linguagem simples: **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo, em linguagem simples: **https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/**
 
 ## A ideia em uma linha
 
@@ -105,7 +105,7 @@ Claude e GPT rodaram no esforêÂ§o padrêÂ£o, entêÂ£o a comparaê
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o projeto "Qual IA usar" em https://github.com/linnoff88-dev/qual-ia-usar (o README explica o kit de testes em kit/testar.py).
+Leia o projeto "Qual IA usar" em https://github.com/linnoff88-dev/arckhe-qual-ia-usar (o README explica o kit de testes em kit/testar.py).
 Eu quero saber qual IA sai mais barata por entrega certa numa tarefa minha: [descreva a tarefa e como êÂ© "ficou certo"].
 1. Me diga, em portuguêÂªs simples, quais 3 ou 4 modelos valem testar para essa tarefa e por quêÂª.
 2. Proponha um teste pequeno: quantas vezes rodar cada modelo e quanto isso deve custar.
@@ -179,7 +179,7 @@ No kit, `kit/motores.json` jêÂ¡ aponta os trêÂªs Gemini para a via `ag
 SêÂ³ precisa do Python 3 (nenhuma biblioteca extra).
 
 ```bash
-git clone https://github.com/linnoff88-dev/qual-ia-usar
+git clone https://github.com/linnoff88-dev/arckhe-qual-ia-usar
 cd qual-ia-usar
 python3 calcular.py --precos                              # tabela de preêÂ§os por token
 python3 calcular.py --arena                               # placar do Agent Arena + pontos por dêÂ³lar

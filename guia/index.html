@@ -2,41 +2,42 @@
 
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Qual IA usar - GEMINI - GPT - CLAUDE</title>
 <meta content="Preço do token engana. Compare Gemini 4 (Neon, Argon, Hydrogen), Claude (Fable, Opus, Sonnet, Haiku) e OpenAI (Astra, Sol, Luna) pelo custo de cada tarefa entregue certa. Dados de 19/11/2026, grátis." name="description"/>
 <meta content="Qual IA usar - GEMINI - GPT - CLAUDE" property="og:title"/>
 <meta content="Gemini 4, Claude e OpenAI comparados pelo que importa: quanto custa cada tarefa entregue certa." property="og:description"/>
-<meta content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner.jpg" property="og:image"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-qual-ia-usar/../capa/capa.png" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -98,7 +99,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -132,10 +133,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -158,7 +159,7 @@
   .bar .nm{font-family:Sora;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .bar .tr{background:var(--bg2);border:1px solid var(--line);border-radius:999px;height:18px;overflow:hidden}
   .bar .fi{height:100%;border-radius:999px;background:var(--mut)}
-  .bar .fi.g{background:#4f8df5} .bar .fi.a{background:#d9a06b} .bar .fi.o{background:#7CE0C6}
+  .bar .fi.g{background:#4f8df5} .bar .fi.a{background:#d9a06b} .bar .fi.o{background:#6C67BD}
   .bar .v{font-family:Sora;font-weight:800;text-align:right}
   @media(max-width:540px){.bar{grid-template-columns:96px minmax(0,1fr) 54px;font-size:.82rem}}
   .leg{display:flex;gap:16px;flex-wrap:wrap;font-size:.85rem;color:var(--mut);margin-top:10px}
@@ -183,7 +184,7 @@
   body.light .calc .res{color:var(--txt)}
   .calcfim{margin-top:14px;font-size:1.05rem}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 <nav><div class="wrap">
@@ -206,7 +207,7 @@
 <a class="sec" href="#base">Fontes</a>
 <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 <button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/qual-ia-usar" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-qual-ia-usar" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -222,14 +223,14 @@
 <a class="btn ghost" href="#comecar">Teste com a sua tarefa</a>
 </div>
 </div>
-<figure><img alt="Qual IA sai mais barata: Google, Claude e OpenAI pelo custo de cada entrega certa" src="assets/banner.jpg"/></figure>
+<figure><img alt="Qual IA sai mais barata: Google, Claude e OpenAI pelo custo de cada entrega certa" src="../capa/capa.png"/></figure>
 </div>
 </header>
 <main>
 <section class="resumo" id="resumo"><div class="wrap">
 <span class="chip">Em uma frase</span>
 <p><strong>Este projeto compara dez modelos de IA de três empresas</strong>: o Gemini 4 do Google (Neon, Argon e Hydrogen), o Claude da Anthropic (Fable, Opus, Sonnet e Haiku) e os modelos da OpenAI que o Codex usa (Astra, Sol e Luna). Ele junta as tabelas oficiais de preço e o placar do Agent Arena, um placar público que mede agentes de IA (IAs que executam uma tarefa sozinhas, passo a passo) fazendo trabalhos reais, consultados em 19/11/2026. Serve para quem paga IA e quer escolher sem desperdiçar dinheiro. Para ler, nêo precisa de nada. Para testar com a sua própria tarefa, bastam os apps que você já usa (ChatGPT, Claude ou Gemini), ou o <strong>kit de testes</strong>, que roda a mesma tarefa em todas as IAs e diz qual acertou mais e gastou menos.</p>
-<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Qual IA sai mais barata: o preço que engana, as 3 faixas, quem vence em cada uma, seu próprio teste, como começar, a prova" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
+<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Qual IA sai mais barata: o preço que engana, as 3 faixas, quem vence em cada uma, seu próprio teste, como começar, a prova" loading="lazy" src="assets/../capa/capa.png" style="width:100%;display:block"/></figure>
 </div></section>
 <section id="explicado"><div class="wrap">
 <span class="chip">O ganho</span>
@@ -286,7 +287,7 @@
 <div class="bar"><span class="nm">Sol 6.2</span><span class="tr"><span class="fi o" style="width:10.5%;display:block"></span></span><span class="v">0,96</span></div>
 <div class="bar"><span class="nm">Argon</span><span class="tr"><span class="fi g" style="width:7%;display:block"></span></span><span class="v">0,66</span></div>
 </div>
-<div class="leg"><span><i style="background:#4f8df5"></i>Google</span><span><i style="background:#d9a06b"></i>Anthropic</span><span><i style="background:#7CE0C6"></i>OpenAI</span><span>US$ por tarefa, valor típico (mediana)</span></div>
+<div class="leg"><span><i style="background:#4f8df5"></i>Google</span><span><i style="background:#d9a06b"></i>Anthropic</span><span><i style="background:#6C67BD"></i>OpenAI</span><span>US$ por tarefa, valor típico (mediana)</span></div>
 <h3 style="margin-top:30px">🏆 Nota no placar (quanto maior, melhor)</h3>
 <div class="bars">
 <div class="bar"><span class="nm">Fable 5.2</span><span class="tr"><span class="fi a" style="width:100%;display:block"></span></span><span class="v">1448</span></div>
@@ -411,7 +412,7 @@
 <div class="pedido" style="position:relative">
 <pre id="pedidoGemini" style="white-space:pre-wrap">Quero usar a minha assinatura do Gemini (Google AI Pro) aqui, junto com você.
 O Gemini CLI nêo aceita mais a assinatura individual; o caminho agora é o Antigravity CLI (agy).
-Siga o README de https://github.com/linnoff88-dev/qual-ia-usar (seçêo "Gemini Pro dentro do Claude Code ou do Codex"):
+Siga o README de https://github.com/linnoff88-dev/arckhe-qual-ia-usar (seçêo "Gemini Pro dentro do Claude Code ou do Codex"):
 1. Instale o Antigravity CLI e me passe o link de login. Eu entro com a minha conta Google e te devolvo o código.
 2. Liste os modelos que a minha conta libera.
 3. Me mostre como você vai chamar o Gemini 4 Neon para criticar o que você fizer, e espere o meu sim antes de usar.</pre>
@@ -462,7 +463,7 @@ Siga o README de https://github.com/linnoff88-dev/qual-ia-usar (seçêo "Gemini 
 <div class="card"><h3>3. Diga sim ao teste</h3><p>Claude e GPT rodam pela assinatura do Claude Code e do Codex. O Gemini roda pela assinatura do Google AI Pro, com o Antigravity CLI (veja <a href="#gemini-pro">como ligar</a>). Fora das assinaturas, é preciso uma conta de uso por demanda (a API) com cartêo. Você aprova quais modelos entram, e ela devolve o relatório.</p></div>
 </div>
 <div class="pedido" style="margin-top:20px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o projeto "Qual IA usar" em https://github.com/linnoff88-dev/qual-ia-usar (o README explica o kit de testes em kit/testar.py).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o projeto "Qual IA usar" em https://github.com/linnoff88-dev/arckhe-qual-ia-usar (o README explica o kit de testes em kit/testar.py).
 Eu quero saber qual IA sai mais barata por entrega certa numa tarefa minha: [descreva a tarefa e como é "ficou certo"].
 1. Me diga, em português simples, quais 3 ou 4 modelos valem testar para essa tarefa e por quê.
 2. Proponha um teste pequeno: quantas vezes rodar cada modelo e quanto isso deve custar.
@@ -471,7 +472,7 @@ Depois do meu sim, monte a tarefa no formato do kit, rode o teste e me mostre o 
 <button class="btn" id="copiarPedido" style="margin-top:10px">Copiar o pedido</button>
 </div>
 <p class="mut" style="margin-top:16px">O pedido manda a IA mostrar o custo e esperar o seu sim antes de gastar qualquer coisa.</p>
-<div class="card" style="margin-top:16px"><h3>🛠️ É técnico e prefere fazer à mêo?</h3><p>A calculadora, as tabelas em planilha e o passo a passo estêo no README, a página de instruções do projeto no GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/qual-ia-usar#instalaçêo-técnica" rel="noopener" target="_blank">Ver a parte técnica</a></p></div>
+<div class="card" style="margin-top:16px"><h3>🛠️ É técnico e prefere fazer à mêo?</h3><p>A calculadora, as tabelas em planilha e o passo a passo estêo no README, a página de instruções do projeto no GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-qual-ia-usar#instalaçêo-técnica" rel="noopener" target="_blank">Ver a parte técnica</a></p></div>
 </div></section>
 <section id="base"><div class="wrap">
 <span class="chip">De onde vem</span>
@@ -510,7 +511,7 @@ Depois do meu sim, monte a tarefa no formato do kit, rode o teste e me mostre o 
 <div class="bar"><span class="nm">Haiku 5.5</span><span class="tr"><span class="fi a" style="width:1.1%;display:block"></span></span><span class="v">0,038</span></div>
 <div class="bar"><span class="nm">Luna</span><span class="tr"><span class="fi o" style="width:0.6%;display:block"></span></span><span class="v">0,008</span></div>
 </div>
-<div class="leg"><span><i style="background:#4f8df5"></i>Google</span><span><i style="background:#d9a06b"></i>Anthropic</span><span><i style="background:#7CE0C6"></i>OpenAI</span><span>centavos de dólar por entrega certa, se fosse pago por uso</span></div>
+<div class="leg"><span><i style="background:#4f8df5"></i>Google</span><span><i style="background:#d9a06b"></i>Anthropic</span><span><i style="background:#6C67BD"></i>OpenAI</span><span>centavos de dólar por entrega certa, se fosse pago por uso</span></div>
 <p class="fonte">Nesta tarefa simples, os três Gemini saíram os mais caros por entrega certa: rodaram no esforço alto, o mesmo do placar, e nesse esforço pensam bastante antes de responder. O Claude e o GPT rodaram no esforço padrêo de cada assistente. Pela API, no esforço padrêo, o Hydrogen custou US$ 0,0087 por entrega, cerca de 2,5 vezes menos que no esforço alto. Pela assinatura você nêo paga por tarefa: o valor mostra quanto custaria por uso. <a href="https://github.com/linnoff88-dev/arckhe-qual-ia-usar/blob/main/resultados/2026-11-19-2317-comprovantes/relatorio.md" rel="noopener" target="_blank">Relatório completo</a>.</p>
 </div></section>
 <section id="faq"><div class="wrap">
@@ -530,7 +531,7 @@ Depois do meu sim, monte a tarefa no formato do kit, rode o teste e me mostre o 
 <div class="wrap">
 <div class="pill">Gemini 4</div><div class="pill">Claude</div><div class="pill">OpenAI</div>
 <p style="margin-top:18px">Qual IA usar · grátis no ARCKHÉ AI, direto na internet ·
-      <a href="https://github.com/linnoff88-dev/qual-ia-usar">linnoff88-dev/qual-ia-usar</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-qual-ia-usar">linnoff88-dev/qual-ia-usar</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>

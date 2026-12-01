@@ -73,7 +73,7 @@
 "3747e72935aba162": "AI A",
 "a241ea9dd69ed4bc": "AI B",
 "7f5fc4de743d3c87": "ARCKHÉ AI",
-"e5ae326bfe6dea8d": "Read the \"Which AI to use\" project at https://github.com/linnoff88-dev/qual-ia-usar (the README explains the method and the calculator).\nI want to know which AI costs the least per correctly completed task of mine: [describe the task and what \"done right\" means].\n1. In plain English, tell me which 3 or 4 models are worth testing for this task and why.\n2. Propose a small test: how many times to run each model and how much it should cost.\n3. Don’t call any model or spend anything before I say yes.\nAfter I say yes, record each attempt in the project’s format, run the calculator, and show me the result.",
+"e5ae326bfe6dea8d": "Read the \"Which AI to use\" project at https://github.com/linnoff88-dev/arckhe-qual-ia-usar (the README explains the method and the calculator).\nI want to know which AI costs the least per correctly completed task of mine: [describe the task and what \"done right\" means].\n1. In plain English, tell me which 3 or 4 models are worth testing for this task and why.\n2. Propose a small test: how many times to run each model and how much it should cost.\n3. Don’t call any model or spend anything before I say yes.\nAfter I say yes, record each attempt in the project’s format, run the calculator, and show me the result.",
 "89690ac571dcf4c9": "MIT",
 "32b16d03f0b58080": "None of the numbers here are our estimates. Everything was checked against the pages below on 19/11/2026.",
 "00706b5e9ede7f2f": "Neon",
