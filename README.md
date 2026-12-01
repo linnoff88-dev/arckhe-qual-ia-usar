@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md) · [English](README.en.md) · [Español](README.es.md)
+
 ï»¿# ê¢Å¡âê¯Â¸Â Qual IA usar - GEMINI - GPT - CLAUDE
 
 <div align="center">
