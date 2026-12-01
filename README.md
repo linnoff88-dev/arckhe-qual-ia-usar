@@ -1,8 +1,8 @@
 ï»¿# ê¢Å¡âê¯Â¸Â Qual IA usar - GEMINI - GPT - CLAUDE
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -285,6 +285,6 @@ GrêÂ¡tis no ARCKHÉ AI, direto na internet. LicenêÂ§a MIT.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
