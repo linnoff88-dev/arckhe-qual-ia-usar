@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Qué IA sale más barata](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/es/)
+[![Qué IA sale más barata](https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/)](https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/es/)
 
 ## Qué es
 
@@ -251,7 +251,7 @@ Si falta el costo, nunca se convierte en cero: el modelo aparece «sin costo» y
 
 `custo por entrega certa = soma do custo de todas as tentativas ÷ número de execuções aprovadas`
 
-Para probar con tareas listas y datos ficticios, usa el protocolo del laboratorio de Gemini 4: [protocolo.md](https://github.com/linnoff88-dev/gemini-4-na-pratica/blob/main/laboratorio/protocolo.md) (en portugués).
+Para probar con tareas listas y datos ficticios, usa el protocolo del laboratorio de Gemini 4: [protocolo.md](https://github.com/linnoff88-dev/arckhe-gemini-4-na-pratica//blob/main/laboratorio/protocolo.md) (en portugués).
 
 ## Fuentes
 

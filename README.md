@@ -253,7 +253,7 @@ Custo ausente nunca vira zero: o modelo aparece como "sem custo" e fica fora da 
 
 `custo por entrega certa = soma do custo de todas as tentativas ÷ número de execuções aprovadas`
 
-Para testar com tarefas prontas e dados fictícios, use o protocolo do laboratório do Gemini 4: [protocolo.md](https://github.com/linnoff88-dev/gemini-4-na-pratica/blob/main/laboratorio/protocolo.md).
+Para testar com tarefas prontas e dados fictícios, use o protocolo do laboratório do Gemini 4: [protocolo.md](https://github.com/linnoff88-dev/arckhe-gemini-4-na-pratica//blob/main/laboratorio/protocolo.md).
 
 ## Fontes
 

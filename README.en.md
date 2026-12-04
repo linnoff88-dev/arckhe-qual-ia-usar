@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Which AI costs less](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/en/)
+[![Which AI costs less](https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/)](https://linnoff88-dev.github.io/arckhe-qual-ia-usar/guia/en/)
 
 ## What it is
 
@@ -251,7 +251,7 @@ Missing cost never becomes zero: the model appears as "no cost" and is excluded 
 
 `cost per successful task = sum of the cost of all attempts ÷ number of approved runs`
 
-To test with ready-made tasks and fictional data, use the Gemini 4 lab protocol: [protocolo.md (in Portuguese)](https://github.com/linnoff88-dev/gemini-4-na-pratica/blob/main/laboratorio/protocolo.md).
+To test with ready-made tasks and fictional data, use the Gemini 4 lab protocol: [protocolo.md (in Portuguese)](https://github.com/linnoff88-dev/arckhe-gemini-4-na-pratica//blob/main/laboratorio/protocolo.md).
 
 ## Sources
 
