@@ -276,4 +276,4 @@ Para testar com tarefas prontas e dados fictícios, use o protocolo do laborató
 | 8 | Tópico no ARCKHÉ AI.LLMS | skill `postar-telegram` | 🧠 |
 | 9 | Vídeo do comparativo no lives4 e embed no guia (3 idiomas) | `yt-pub-x3` | ⚙️ x3 + 🧠 |
 
-Grátis no https://linnoff88-dev.github.io/arckhe-qual-ia-usar, direto na internet. Licença MIT.
+Grátis no https://linnoff88-dev.github.io/arckhe-qual-ia-usar,/ direto na internet. Licença MIT.
